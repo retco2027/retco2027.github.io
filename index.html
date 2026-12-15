@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=2.0" />
+  <title>RETCO-VII 2027 | IIT Hyderabad</title>
+  <meta name="description" content="RETCO-VII: 7th National Conference on Recent Trends in the study of Compact Objects: Theory and Observation, IIT Hyderabad, 2027." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'> </text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div id="announcement" class="announcement" hidden></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <a href="#top" class="brand"><span class="brand-mark"> </span> <span id="nav-brand">RETCO-VII</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="#about">About</a>
+      <a href="#topics">Topics</a>
+      <a href="#dates">Dates</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#programme">Programme</a>
+      <a href="#registration">Registration</a>
+      <a href="#committees">Committees</a>
+      <a href="#venue">Venue</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow" id="hero-edition"></p>
+      <h1><span id="hero-short"></span> <span class="year" id="hero-year"></span></h1>
+      <p class="hero-full" id="hero-full"></p>
+      <div class="hero-meta">
+        <span> <span id="hero-dates"></span></span>
+        <span> <span id="hero-venue"></span></span>
+      </div>
+      <div class="hero-buttons" id="hero-buttons"></div>
+      <div class="countdown" id="countdown" aria-label="Countdown to the conference"></div>
+      <div class="logos" id="logos"></div>
+    </div>
+  </section>
+
+  <main>
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About the conference</h2>
+        <div id="about-text"></div>
+      </div>
+    </section>
+
+    <section id="topics" class="section alt">
+      <div class="container">
+        <h2>Scientific topics</h2>
+        <div class="grid topics" id="topics-grid"></div>
+      </div>
+    </section>
+
+    <section id="dates" class="section">
+      <div class="container narrow">
+        <h2>Important dates</h2>
+        <ol class="timeline" id="dates-list"></ol>
+      </div>
+    </section>
+
+    <section id="speakers" class="section alt">
+      <div class="container">
+        <h2>Invited speakers</h2>
+        <div class="grid speakers" id="speakers-grid"></div>
+      </div>
+    </section>
+
+    <section id="programme" class="section">
+      <div class="container narrow">
+        <h2>Programme</h2>
+        <div id="programme-content"></div>
+      </div>
+    </section>
+
+    <section id="registration" class="section alt">
+      <div class="container narrow">
+        <h2>Registration</h2>
+        <p id="reg-text"></p>
+        <table class="fees">
+          <thead><tr><th>Category</th><th>Registration fee</th></tr></thead>
+          <tbody id="fees-body"></tbody>
+        </table>
+        <p class="muted" id="fee-note"></p>
+        <h3>Accommodation</h3>
+        <p id="accommodation"></p>
+        <div class="hero-buttons left" id="reg-buttons"></div>
+      </div>
+    </section>
+
+    <section id="committees" class="section">
+      <div class="container">
+        <h2>Committees</h2>
+        <div class="two-col">
+          <div>
+            <h3>Scientific Organising Committee</h3>
+            <ul class="people" id="soc"></ul>
+          </div>
+          <div>
+            <h3>Local Organising Committee</h3>
+            <ul class="people" id="loc"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="venue" class="section alt">
+      <div class="container">
+        <h2>Venue and travel</h2>
+        <div class="two-col">
+          <div>
+            <p id="venue-text"></p>
+            <dl class="travel" id="travel"></dl>
+          </div>
+          <div class="map"><iframe id="map" title="Map of IIT Hyderabad" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section" hidden>
+      <div class="container">
+        <h2>Gallery</h2>
+        <div class="gallery" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container narrow center">
+        <h2>Contact</h2>
+        <p>Mayukh Pahari</p>
+        <p>Department of Physics, IIT Hyderabad</p>
+        <p class="email"><a id="contact-email" href="#"></a></p>
+        <div class="contacts" id="contact-people"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="foot-year"></span> <span id="foot-name"></span> · <span id="foot-venue"></span></p>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
