@@ -13,7 +13,7 @@ const CONFIG = {
   shortName: "REcent Trends in the study of Compact Objects: \nTheory and Observation",
   year: "(RETCO-VII 2027)",
   edition: "7th National Conference on",
-  dates: " –  June 2027",          // shown in the hero
+  dates: "10 – 12 June 2027",          // shown in the hero
   venue: "Indian Institute of Technology Hyderabad",
   venueShort: "Department of Physics \nIndian Institute of Technology Hyderabad",
   organiser: "TODO: Department of Physics, IIT Hyderabad",
