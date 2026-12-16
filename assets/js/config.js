@@ -51,10 +51,11 @@ const CONFIG = {
   /* ---------- Important dates ---------- */
   importantDates: [
     { label: "Abstract submission opens",          date: "20/12/2026" },
-    { label: "Abstract submission deadline", date: "TODO" },
-    { label: "Notification of acceptance",  date: "TODO" },
-    { label: "Payment of registration fee", date: "TODO" },
-    { label: "Conference",                  date: "TODO", highlight: true },
+    { label: "Abstract submission deadline", date: "28/02/2027" },
+    { label: "Notification of acceptance",  date: "20/03/2027" },
+    { label: "Registration opens", date: "20/03/2027" },
+    { label: "Registration closes", date: "21/04/2027" }, 
+    { label: "Conference starts",                  date: "10/06/2027", highlight: true },
   ],
 
   /* ---------- Invited speakers ----------
