@@ -89,7 +89,7 @@ const CONFIG = {
   /* ---------- Committees ---------- */
   soc: [
     // { name: "Name", affiliation: "Institute" },
-    { name: "Anuj Nandi", affiliation: "URSC" },
+    { name: "Anuj Nandi", affiliation: "URSC" }  { name: "C. S Stalin", affiliation: "IIA" },
     { name: "C. S Stalin", affiliation: "IIA" },
     { name: "Gulab Chand Dewangan", affiliation: "IUCAA" },
     { name: "Indranil Chattopadhyay", affiliation: "ARIES" },
