@@ -53,9 +53,9 @@ const CONFIG = {
     { label: "Abstract submission opens", date: "20/12/2026" },
     { label: "Abstract submission deadline", date: "28/02/2027" },
     { label: "Notification of acceptance",  date: "20/03/2027" },
-    { label: "Registration opens", date: "20/03/2027" },
+    { label: "Registration opens", date: "21/03/2027" },
     { label: "Registration closes", date: "21/04/2027" }, 
-    { label: "Conference starts",                  date: "10/06/2027", highlight: true },
+    { label: "Conference starts", date: "10/06/2027", highlight: true },
   ],
 
   /* ---------- Invited speakers ----------
@@ -89,7 +89,16 @@ const CONFIG = {
   /* ---------- Committees ---------- */
   soc: [
     // { name: "Name", affiliation: "Institute" },
-    { name: "TODO", affiliation: "ISRO" },
+    { name: "Anuj Nandi", affiliation: "URSC" },
+    { name: "Santabrata Das", affiliation: "IITG" },
+    { name: "Sudip Bhattacharyya", affiliation: "TIFR" },
+    { name: "Indranil Chattopadhyay", affiliation: "ARIES" },
+    { name: "Samir Mandal", affiliation: "IIST" },
+    { name: "Gulab Chand Dewangan", affiliation: "IUCAA" },
+    { name: "C. S Stalin", affiliation: "IIA" },
+    { name: "Manoneeta Chakraborty", affiliation: "IITI" },
+    { name: "Vikram Rana", affiliation: "RRI" },
+    { name: "Mayukh Pahari", affiliation: "IITH" },
   ],
   loc: [
     { name: "TODO", affiliation: "IIT Hyderabad" },
