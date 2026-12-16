@@ -127,6 +127,14 @@ h3 { font-size: 1.2rem; margin-top: 1.2em; }
 #soc { columns: 2; column-gap: 2.5rem; }
 #soc li { break-inside: avoid; }
 
+/* Phones and small screens: stack the committees, one column each */
+@media (max-width: 900px) {
+  #committees .two-col { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  #soc { columns: 1; }
+}
+
 /* Venue */
 .travel dt { font-weight: 600; margin-top: .9rem; }
 .travel dd { margin: .2rem 0 0; color: var(--muted); }
