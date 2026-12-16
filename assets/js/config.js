@@ -101,7 +101,10 @@ const CONFIG = {
     { name: "Vikram Rana", affiliation: "RRI" },
   ],
   loc: [
-    { name: "TODO", affiliation: "IIT Hyderabad" },
+    { name: "Mayukh Pahari", affiliation: "IIT Hyderabad" },
+    { name: "Vishal Jadoliya", affiliation: "IIT Hyderabad" },
+    { name: "Anurag Baruah", affiliation: "IIT Hyderabad" },
+    { name: "Megha Tomer", affiliation: "IIT Hyderabad" },
   ],
 
   /* ---------- Venue & travel ---------- */
