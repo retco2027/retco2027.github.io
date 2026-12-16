@@ -122,6 +122,11 @@ h3 { font-size: 1.2rem; margin-top: 1.2em; }
 .people li { padding: .55rem 0; border-bottom: 1px solid var(--line); }
 .people .aff { color: var(--muted); font-size: .92rem; }
 
+/* Scientific Organising Committee in two columns (5 + 5) */
+#committees .two-col { grid-template-columns: 2fr 1fr; }
+#soc { columns: 2; column-gap: 2.5rem; }
+#soc li { break-inside: avoid; }
+
 /* Venue */
 .travel dt { font-weight: 600; margin-top: .9rem; }
 .travel dd { margin: .2rem 0 0; color: var(--muted); }
