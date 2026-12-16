@@ -25,7 +25,7 @@ const CONFIG = {
 
   /* ---------- Logos (put files in assets/img/) ---------- */
   logos: [
-    // { src: "assets/img/iith-logo.png", alt: "IIT Hyderabad" },
+    { src: "assets/img/iith-logo.png", alt: "IIT Hyderabad" },
     // { src: "assets/img/sponsor.png",   alt: "Sponsor name" },
   ],
 
