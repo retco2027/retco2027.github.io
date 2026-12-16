@@ -40,6 +40,12 @@
   $("dates-list").innerHTML = C.importantDates.map((d) => `
     <li class="${d.highlight ? "hl" : ""}"><span>${esc(d.label)}</span><span class="when">${esc(d.date)}</span></li>`).join("");
 
+  /* ---- Registration ---- */
+  $("reg-text").textContent = C.registrationText;
+  $("fees-body").innerHTML = C.fees.map((f) => `<tr><td>${esc(f.category)}</td><td>${esc(f.fee)}</td></tr>`).join("");
+  $("fee-note").textContent = C.feeNote;
+  $("accommodation").textContent = C.accommodationText;
+
   /* ---- Speakers ---- */
   $("speakers-grid").innerHTML = C.speakers.length
     ? C.speakers.map((s) => `
@@ -57,12 +63,6 @@
           ${d.sessions.map((s) => `<tr><td>${esc(s.time)}</td><td>${esc(s.title)}${s.speaker ? `<span class="sp">${esc(s.speaker)}</span>` : ""}</td></tr>`).join("")}
         </tbody></table></div>`).join("")
     : `<p class="placeholder">${esc(C.programmeNote)}</p>`;
-
-  /* ---- Registration ---- */
-  $("reg-text").textContent = C.registrationText;
-  $("fees-body").innerHTML = C.fees.map((f) => `<tr><td>${esc(f.category)}</td><td>${esc(f.fee)}</td></tr>`).join("");
-  $("fee-note").textContent = C.feeNote;
-  $("accommodation").textContent = C.accommodationText;
 
   /* ---- Committees ---- */
   const people = (list) => list.map((p) => `<li><strong>${esc(p.name)}</strong>${p.affiliation ? ` <span class="aff">— ${esc(p.affiliation)}</span>` : ""}</li>`).join("");
