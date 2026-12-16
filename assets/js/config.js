@@ -1,12 +1,3 @@
-/* =====================================================================
-   RETCO-VII — SITE CONFIGURATION
-   ---------------------------------------------------------------------
-   Edit ONLY this file to update the website content.
-   Anything marked TODO is a placeholder — replace before going live.
-   Lists (speakers, committees, dates…) can be extended or shortened
-   freely; the page builds itself from whatever is here.
-   ===================================================================== */
-
 const CONFIG = {
 
   /* ---------- Basic info ---------- */
@@ -108,15 +99,15 @@ const CONFIG = {
   ],
 
   /* ---------- Venue & travel ---------- */
-  venueText: "IIT Hyderabad's campus is at Kandi, Sangareddy, on the Mumbai Highway (NH-65), about 60 km from Rajiv Gandhi International Airport and roughly 50 km from Secunderabad railway station.",
+  venueText: "IIT Hyderabad's campus is at Kandi, Sangareddy, on the Mumbai Highway (NH-65), about 60 km from Rajiv Gandhi International Airport and roughly 70 km from Secunderabad railway station.",
   travel: [
     { mode: "By air",  text: "Rajiv Gandhi International Airport (HYD), Shamshabad — about 1.5 hours by cab via the Outer Ring Road." },
-    { mode: "By rail", text: "Secunderabad, Hyderabad (Nampally) or Lingampally stations — about 1–1.5 hours by cab." },
+    { mode: "By rail", text: "Secunderabad or Lingampally stations — about 1–1.5 hours by cab." },
   ],
   mapEmbed: "https://www.google.com/maps?q=IIT+Hyderabad+Kandi&output=embed",
 
   /* ---------- Contact ---------- */
-  contactEmail: "retco2027@example.com",   // TODO
+  contactEmail: "nakshtra.astroclub@phy.iith.ac.in",   // TODO
   contactPeople: [
      // { name: "Mayukh Pahari", email: "mayukh@phy.iith.ac.in" },
   ],
