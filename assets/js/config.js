@@ -78,7 +78,7 @@ const CONFIG = {
   ],
 
   /* ---------- Registration ---------- */
-  registrationText: "Participation is by registration. Selected participants will be informed by email.",
+  registrationText: "Participation is by registration. Selected participants will be informed by email. No participation is allowed without a poster or an oral presentation.",
   fees: [
     { category: "Students (PhD / MSc)",     fee: "TODO" },
     { category: "Postdocs",                 fee: "TODO" },
