@@ -49,6 +49,15 @@ const CONFIG = {
     { label: "Conference starts", date: "10/06/2027", highlight: true },
   ],
 
+  /* ---------- Registration ---------- */
+  registrationText: "Participation is by registration. Selected participants will be informed by email. No participation is allowed without a poster or an oral presentation.",
+  fees: [
+    { category: "Students (PhD / MSc)",     fee: "₹2,000, all-inclusive" },
+    { category: "Postdocs",                 fee: "₹2,500, all-inclusive" },
+    { category: "Faculty / Scientists",     fee: "₹4,000 + guest house accommodation charges" },
+  ],
+  accommodationText: "On-campus accommodation will be provided to the participants.",
+
   /* ---------- Invited speakers ----------
      photo: optional path, e.g. "assets/img/speakers/name.jpg"
      (initials are shown when there is no photo)               */
@@ -67,15 +76,6 @@ const CONFIG = {
     //     { time: "10:00 – 11:00", title: "Session 1: Accretion physics", speaker: "Chair: TBA" },
     // ]},
   ],
-
-  /* ---------- Registration ---------- */
-  registrationText: "Participation is by registration. Selected participants will be informed by email. No participation is allowed without a poster or an oral presentation.",
-  fees: [
-    { category: "Students (PhD / MSc)",     fee: "₹2,000, all-inclusive" },
-    { category: "Postdocs",                 fee: "₹2,500, all-inclusive" },
-    { category: "Faculty / Scientists",     fee: "₹4,000 + guest house accommodation charges" },
-  ],
-  accommodationText: "On-campus accommodation will be provided to the participants.",
 
   /* ---------- Committees ---------- */
   soc: [
