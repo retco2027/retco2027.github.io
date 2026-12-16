@@ -66,7 +66,7 @@ h3 { font-size: 1.2rem; margin-top: 1.2em; }
 .countdown strong { display: block; font-family: var(--serif); font-size: 1.9rem; }
 .countdown span { font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; color: #b9c2e0; }
 .logos { display: flex; gap: 1.5rem; justify-content: center; align-items: center; margin-top: 2.2rem; flex-wrap: wrap; }
-.logos img { height: 64px; width: auto; background: #fff; border-radius: 10px; padding: 6px; }
+.logos img { height: 120px; width: auto; background: #fff; border-radius: 12px; padding: 8px; }
 
 /* ===== Sections ===== */
 .section { padding: 4.5rem 1.5rem; }
