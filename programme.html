@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programme | RETCO-VII 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    /* Styles used only on this page */
+    .prog-page { padding: 3rem 1.5rem 4rem; background: var(--paper-alt); min-height: 70vh; }
+    .prog-page .container { max-width: 900px; }
+    .prog-page h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); text-align: center; }
+    .prog-page h1::after { content: ""; display: block; width: 56px; height: 3px; background: var(--accent); margin: .45em auto 0; border-radius: 2px; }
+    .highlight-box { background: #fff8eb; border-left: 4px solid var(--accent); border-radius: 10px; padding: 1rem 1.2rem; margin: 1.5rem 0 2rem; }
+    .day { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 1.2rem 1.4rem; margin-bottom: 1.5rem; }
+    .day h2 { font-size: 1.35rem; }
+    .day h2::after { display: none; }
+    .sessions { width: 100%; border-collapse: collapse; }
+    .sessions td { padding: .6rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .sessions tr:last-child td { border-bottom: 0; }
+    .sessions td:first-child { white-space: nowrap; color: var(--muted); width: 130px; font-variant-numeric: tabular-nums; }
+    .sessions .sp { display: block; color: var(--muted); font-size: .92rem; }
+    .sessions tr.break td { color: var(--muted); font-style: italic; background: var(--paper-alt); }
+    .sessions tr.special td:last-child { font-weight: 600; color: #b86e00; }
+    .sessions tr.special .sp { font-weight: 400; }
+    .prog-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; margin-top: 2rem; }
+    @media (max-width: 520px) { .sessions td:first-child { width: 95px; white-space: normal; } }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Navigation (same menu as the main page) ===== -->
+  <header class="nav">
+    <a href="index.html" class="brand">RETCO-VII</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="navLinks">
+      <a href="index.html#about">About</a>
+      <a href="index.html#topics">Topics</a>
+      <a href="index.html#dates">Dates</a>
+      <a href="index.html#registration">Registration</a>
+      <a href="index.html#speakers">Speakers</a>
+      <a href="programme.html" class="active">Programme</a>
+      <a href="index.html#committees">Committees</a>
+      <a href="index.html#venue">Venue</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="poster.html">Poster</a>
+    </nav>
+  </header>
+
+  <main class="prog-page">
+    <div class="container">
+      <h1>Programme</h1>
+
+      <div class="highlight-box">
+        <strong>Special session:</strong> 75 years of Bondi flow
+      </div>
+
+      <!-- ============================================================
+           HOW TO EDIT
+           - Each day is one <div class="day"> ... </div> block.
+             Copy a whole block to add another day.
+           - Each row is <tr> ... </tr>. Copy a row to add a session.
+           - <span class="sp"> ... </span> is the small grey line
+             (speaker, chair, title of talk). Delete it if not needed.
+           - Rows with class="break" are shaded (tea, lunch).
+           - Rows with class="special" are highlighted in orange.
+           ============================================================ -->
+
+      <!-- ===== Day 1 ===== -->
+      <div class="day">
+        <h2>Day 1: Thursday, 10 June 2027</h2>
+        <table class="sessions"><tbody>
+          <tr><td>08:30 – 09:30</td><td>Registration</td></tr>
+          <tr><td>09:30 – 10:00</td><td>Inauguration</td></tr>
+          <tr><td>10:00 – 11:00</td><td>Session 1: TBA<span class="sp">Chair: TBA</span></td></tr>
+          <tr class="break"><td>11:00 – 11:30</td><td>Tea break</td></tr>
+          <tr><td>11:30 – 13:00</td><td>Session 2: TBA<span class="sp">Chair: TBA</span></td></tr>
+          <tr class="break"><td>13:00 – 14:00</td><td>Lunch</td></tr>
+          <tr class="special"><td>14:00 – 15:30</td><td>Special session: 75 years of Bondi flow<span class="sp">Chair: TBA</span></td></tr>
+        </tbody></table>
+      </div>
+
+      <!-- ===== Day 2 ===== -->
+      <div class="day">
+        <h2>Day 2: Friday, 11 June 2027</h2>
+        <table class="sessions"><tbody>
+          <tr><td>09:30 – 11:00</td><td>Session 3: TBA<span class="sp">Chair: TBA</span></td></tr>
+          <tr class="break"><td>11:00 – 11:30</td><td>Tea break</td></tr>
+          <tr><td>11:30 – 13:00</td><td>Session 4: TBA<span class="sp">Chair: TBA</span></td></tr>
+        </tbody></table>
+      </div>
+
+      <!-- ===== Day 3 ===== -->
+      <div class="day">
+        <h2>Day 3: Saturday, 12 June 2027</h2>
+        <table class="sessions"><tbody>
+          <tr><td>09:30 – 11:00</td><td>Session 5: TBA<span class="sp">Chair: TBA</span></td></tr>
+          <tr class="break"><td>11:00 – 11:30</td><td>Tea break</td></tr>
+          <tr><td>11:30 – 12:30</td><td>Concluding session</td></tr>
+        </tbody></table>
+      </div>
+
+      <div class="prog-actions">
+        <!-- Optional: uncomment after uploading a PDF of the programme
+        <a class="btn btn-primary" href="assets/programme.pdf" download>⬇ Download programme (PDF)</a>
+        -->
+        <a class="btn btn-ghost" href="index.html" style="border-color: var(--ink); color: var(--ink);">← Back to main page</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2027 RETCO-VII · Indian Institute of Technology Hyderabad</p>
+    <p class="muted"><a href="index.html">Home</a></p>
+  </footer>
+
+  <!-- Mobile menu button -->
+  <script>
+    const t = document.getElementById("navToggle"), l = document.getElementById("navLinks");
+    t.addEventListener("click", () => { const o = l.classList.toggle("open"); t.setAttribute("aria-expanded", o); });
+  </script>
+</body>
+</html>
