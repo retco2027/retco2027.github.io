@@ -68,7 +68,7 @@ const CONFIG = {
 
   /* ---------- Programme ----------
      Leave days empty to show "Programme will be announced". */
-  programmeNote: "Special session on 75 years of Bondi flow. The detailed programme will be posted here closer to the conference.",
+  programmeNote: "Special session on 75 years of Bondi flow.",
   programme: [
     // { day: "Day 1 — Mon, 1 March 2027", sessions: [
     //     { time: "09:00 – 09:30", title: "Registration" },
