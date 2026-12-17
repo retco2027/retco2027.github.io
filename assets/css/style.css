@@ -109,6 +109,7 @@ h3 { font-size: 1.2rem; margin-top: 1.2em; }
 .sessions td { padding: .55rem .6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
 .sessions td:first-child { white-space: nowrap; color: var(--muted); width: 140px; font-variant-numeric: tabular-nums; }
 .sessions .sp { display: block; color: var(--muted); font-size: .9rem; }
+#programme { display: none; }
 
 /* Fees */
 .fees { width: 100%; border-collapse: collapse; margin: 1rem 0; background: var(--paper); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); }
