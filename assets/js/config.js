@@ -70,11 +70,11 @@ const CONFIG = {
      Leave days empty to show "Programme will be announced". */
   programmeNote: "The detailed programme will be posted here closer to the conference.",
   programme: [
-    // { day: "Day 1 — Mon, 1 March 2027", sessions: [
-    //     { time: "09:00 – 09:30", title: "Registration" },
+    { day: "Day 1 — Mon, 1 March 2027", sessions: [
+         { time: "09:00 – 09:30", title: "Registration" },
     //     { time: "09:30 – 10:00", title: "Inauguration" },
     //     { time: "10:00 – 11:00", title: "Session 1: Accretion physics", speaker: "Chair: TBA" },
-    // ]},
+    ]},
   ],
 
   /* ---------- Committees ---------- */
