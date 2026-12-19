@@ -41,7 +41,7 @@
 
   <main class="sub-page">
     <div class="container">
-      <h1>Invited Speakers</h1>
+      <h1>Speakers</h1>
 
       <!-- Filled in automatically from the "speakers" list in assets/js/config.js.
            To add a speaker, edit config.js — not this file. -->
@@ -72,7 +72,7 @@
               <p>${esc(s.affiliation)}</p>
               ${s.talk ? `<p class="talk">${esc(s.talk)}</p>` : ""}
             </div>`).join("")
-        : `<p class="placeholder">${esc(C.speakersNote || "Invited speakers will be announced soon.")}</p>`;
+        : `<p class="placeholder">${esc(C.speakersNote || "Speakers will be announced soon.")}</p>`;
     })();
 
     /* Mobile menu button */
