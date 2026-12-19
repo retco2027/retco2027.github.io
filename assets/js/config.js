@@ -11,7 +11,7 @@ const CONFIG = {
 
   /* Links for the big buttons. Leave "" to hide a button. */
   registrationLink: "",   // TODO: Google Form / Indico link
-  abstractLink: "https://forms.gle/Gb4JrLCyHkQxHbL79",       // TODO: abstract submission link
+  abstractLink: "", //"https://forms.gle/Gb4JrLCyHkQxHbL79",       // TODO: abstract submission link
   brochureLink: "",       // TODO: e.g. "assets/RETCO-VII-brochure.pdf"
 
   /* ---------- Logos (put files in assets/img/) ---------- */
