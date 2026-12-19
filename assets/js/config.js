@@ -63,7 +63,7 @@ const CONFIG = {
   /* ---------- Invited speakers ----------
      photo: optional path, e.g. "assets/img/speakers/name.jpg"
      (initials are shown when there is no photo)               */
-  speakersNote: "Invited speakers will be announced soon.",
+  speakersNote: "speakers will be announced soon.",
   speakers: [
     // { name: "Prof. Firstname Lastname", affiliation: "Institute", photo: "" },
   ],
