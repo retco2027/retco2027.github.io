@@ -3,23 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Poster | RETCO-VII 2027</title>
+  <title>Posters | RETCO-VII 2027</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/style.css?v=10" />
   <style>
     /* Styles used only on this page */
-    .poster-page { padding: 3rem 1.5rem 4rem; text-align: center; background: var(--paper-alt); min-height: 70vh; }
-    .poster-page h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
-    .poster-page h1::after { content: ""; display: block; width: 56px; height: 3px; background: var(--accent); margin: .45em auto 0; border-radius: 2px; }
-    .poster-img { max-width: 900px; width: 100%; margin: 1.5rem auto; border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,.18); }
-    .poster-actions { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
+    .sub-page { padding: 3rem 1.5rem 4rem; background: var(--paper-alt); min-height: 70vh; }
+    .sub-page h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); text-align: center; }
+    .sub-page h1::after { content: ""; display: block; width: 56px; height: 3px; background: var(--accent); margin: .45em auto 0; border-radius: 2px; }
+    .intro { text-align: center; color: var(--muted); max-width: 680px; margin: 1rem auto 2rem; }
+    .poster-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.3rem; }
+    .poster-card { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; text-decoration: none; color: var(--ink); transition: transform .2s, border-color .2s; display: flex; flex-direction: column; }
+    .poster-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .poster-card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top; background: var(--paper-alt); }
+    .poster-card .info { padding: .8rem 1rem 1rem; }
+    .poster-card .num { font-size: .78rem; color: #b86e00; font-weight: 600; letter-spacing: .05em; }
+    .poster-card h3 { font-size: 1rem; margin: .25rem 0 .3rem; line-height: 1.35; }
+    .poster-card p { margin: 0; font-size: .88rem; color: var(--muted); }
+    .back { text-align: center; margin-top: 2.5rem; }
   </style>
 </head>
 <body>
 
-  <!-- ===== Navigation (links go back to sections of the main page) ===== -->
+  <!-- ===== Navigation (keep the same on every page) ===== -->
   <header class="nav">
     <a href="index.html" class="brand">RETCO-VII</a>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
@@ -28,8 +36,8 @@
       <a href="index.html#topics">Topics</a>
       <a href="index.html#dates">Dates</a>
       <a href="index.html#registration">Registration</a>
-      <a href="poster.html" class="active">Poster</a>
-      <a href="index.html#speakers">Speakers</a>
+      <a href="poster.html" class="active">Posters</a>
+      <a href="speakers.html">Speakers</a>
       <a href="programme.html">Programme</a>
       <a href="index.html#committees">Committees</a>
       <a href="index.html#venue">Venue</a>
@@ -37,16 +45,39 @@
     </nav>
   </header>
 
-  <!-- ===== Poster ===== -->
-  <main class="poster-page">
-    <h1>Conference Poster</h1>
+  <main class="sub-page">
+    <div class="container">
+      <h1>Participant Posters</h1>
+      <p class="intro">Posters presented by participants at RETCO-VII. Click a poster to view it in full.</p>
 
-    <!-- TODO: change the file name if your poster is named differently -->
-    <img class="poster-img" src="assets/img/poster.jpg" alt="RETCO-VII 2027 conference poster">
+      <div class="poster-grid">
 
-    <div class="poster-actions">
-      <a class="btn btn-primary" href="assets/img/poster.pdf" download>⬇ Download poster (PDF)</a>
-      <a class="btn btn-ghost" href="index.html" style="border-color: var(--ink); color: var(--ink);">← Back to main page</a>
+        <!-- ============================================================
+             HOW TO ADD A POSTER
+             1. Upload the poster files to assets/posters/
+                (an image for the preview, e.g. P01.jpg, and the PDF, e.g. P01.pdf)
+             2. Copy the EXAMPLE block below and paste it ABOVE this note,
+                outside the grey comment. Change the file names, title and author.
+             3. Delete the "will be uploaded" message once the first poster is added.
+             ============================================================ -->
+
+        <!-- EXAMPLE (switched off — copy the 8 lines from <a ...> to </a>):
+        <a class="poster-card" href="assets/posters/P01.pdf" target="_blank" rel="noopener">
+          <img src="assets/posters/P01.jpg" alt="Poster P01" loading="lazy">
+          <div class="info">
+            <div class="num">P01</div>
+            <h3>Title of the poster</h3>
+            <p>Presenter name, Institute</p>
+          </div>
+        </a>
+        -->
+
+        <!-- Message shown until posters are added — delete this line then -->
+        <p class="placeholder">Posters submitted by participants will be uploaded here.</p>
+
+      </div>
+
+      <p class="back"><a class="btn btn-ghost" href="index.html" style="border-color: var(--ink); color: var(--ink);">← Back to main page</a></p>
     </div>
   </main>
 

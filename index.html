@@ -2,20 +2,27 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=2.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RETCO-VII 2027 | IIT Hyderabad</title>
   <meta name="description" content="RETCO-VII: 7th National Conference on Recent Trends in the study of Compact Objects: Theory and Observation, IIT Hyderabad, 2027." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'> </text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/style.css?v=10" />
+  <style>
+    /* Conference poster section (main page only) */
+    .main-poster { width: 100%; max-width: 700px; margin: 1.5rem auto; border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,.18); }
+  </style>
 </head>
 <body>
 
   <div id="announcement" class="announcement" hidden></div>
 
-  <!-- ===== Navigation ===== -->
+  <!-- ===== Navigation =====
+       "#name" links jump to a section of this page;
+       "name.html" links open a separate page.
+       Keep this menu the same on every page. -->
   <header class="nav" id="nav">
     <a href="#top" class="brand"><span class="brand-mark"> </span> <span id="nav-brand">RETCO-VII</span></a>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
@@ -24,8 +31,8 @@
       <a href="#topics">Topics</a>
       <a href="#dates">Dates</a>
       <a href="#registration">Registration</a>
-      <a href="poster.html">Poster</a>
-      <a href="#speakers">Speakers</a>
+      <a href="poster.html">Posters</a>
+      <a href="speakers.html">Speakers</a>
       <a href="programme.html">Programme</a>
       <a href="#committees">Committees</a>
       <a href="#venue">Venue</a>
@@ -47,7 +54,6 @@
       <div class="hero-buttons" id="hero-buttons"></div>
       <div class="countdown" id="countdown" aria-label="Countdown to the conference"></div>
       <div class="logos" id="logos"></div>
-      <p class="eyebrow" id="hero-edition"></p>
     </div>
   </section>
 
@@ -126,13 +132,22 @@
         <div class="contacts" id="contact-people"></div>
       </div>
     </section>
+
+    <!-- ===== Conference poster (after Contact) ===== -->
+    <section id="poster" class="section alt">
+      <div class="container narrow center">
+        <h2>Conference poster</h2>
+        <img class="main-poster" src="assets/img/poster.jpg" alt="RETCO-VII 2027 conference poster" loading="lazy">
+        <p><a class="btn btn-primary" href="assets/img/poster.pdf" download>⬇ Download poster (PDF)</a></p>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
     <p>© <span id="foot-year"></span> <span id="foot-name"></span> · <span id="foot-venue"></span></p>
   </footer>
 
-  <script src="assets/js/config.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/config.js?v=10"></script>
+  <script src="assets/js/main.js?v=10"></script>
 </body>
 </html>
