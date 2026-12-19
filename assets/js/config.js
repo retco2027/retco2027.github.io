@@ -21,7 +21,7 @@ const CONFIG = {
   ],
 
   /* ---------- Announcement bar (leave "" to hide) ---------- */
-  // announcement: "First announcement — registration opens soon. Watch this space!",
+  announcement: "",
 
   /* ---------- About ---------- */
   about: [
