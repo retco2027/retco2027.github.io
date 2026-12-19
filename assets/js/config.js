@@ -94,10 +94,16 @@ const CONFIG = {
     { name: "Vikram Rana", affiliation: "RRI" },
   ],
   loc: [
-    { name: "  Mayukh Pahari" },
-    { name: "  Vishal Jadoliya"},
+    { name: "  Mayukh Pahari (Convenor)"},
+    { name: "  Shantanu Desai},
     { name: "  Anurag Baruah" },
+    { name: "  Abhinav Jamwal" },
+    { name: "  Lilavati Tandi" },
     { name: "  Megha Tomer"},
+    { name: "  Sameer Choudhary" },
+    { name: "  Sanjeev K" },
+    { name: "  Shivanshu Pandey"},
+    { name: "  Vishal Jadoliya"},
   ],
 
   /* ---------- Venue & travel ---------- */
