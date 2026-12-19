@@ -214,3 +214,7 @@ h3 { font-size: 1.2rem; margin-top: 1.2em; }
   50%      { box-shadow: 0 0 0 14px rgba(245, 165, 36, 0); }
 }
 @media (prefers-reduced-motion: reduce) { #reg-buttons .btn { animation: none; } }
+
+/* Important dates: Abstract submission deadline in red */
+#dates-list li:nth-child(2) span { color: #d62828; font-weight: 700; }
+#dates-list li:nth-child(2)::before { background: #d62828; border-color: #d62828; }
