@@ -56,7 +56,7 @@ const CONFIG = {
   fees: [
     { category: "Students (PhD / MSc)",     fee: "₹2,000, all-inclusive" },
     { category: "Postdocs/research associates",                 fee: "₹3000, all-inclusive" },
-    { category: "Faculty / Scientists",     fee: "₹4,000 (guest house accommodation separate) },
+    { category: "Faculty / Scientists",     fee: "₹4,000 (guest house accommodation separate)" },
   ],
   accommodationText: "On-campus accommodation will be provided to the participants.",
 
