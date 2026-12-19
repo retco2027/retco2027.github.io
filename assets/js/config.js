@@ -54,7 +54,7 @@ const CONFIG = {
   /* ---------- Registration ---------- */
   registrationText: "Participation is by registration. Selected participants will be informed by email. No participation is allowed without a poster or an oral presentation.",
   fees: [
-    { category: "Students (PhD / MSc)",     fee: "₹2,000, all-inclusive" },
+    { category: "PhD Scholars",     fee: "₹2,000, all-inclusive" },
     { category: "Postdocs/research associates",                 fee: "₹3000, all-inclusive" },
     { category: "Faculty / Scientists",     fee: "₹4,000 (guest house accommodation separate)" },
   ],
