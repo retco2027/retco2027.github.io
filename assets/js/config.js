@@ -28,7 +28,7 @@ const CONFIG = {
     "The seventh biennial conference RETCO-VII will take place at the Indian Institute of Technology Hyderabad during 10 - 12 June 2027.",
     "Earlier meetings of this series were held at IIT, Guwahati (RETCO-I, 2013), ARIES, Nainital (RETCO-II, 2015), IIST, Trivandrum (RETCO-III, 2017), IUCAA, Pune (RETCO-IV, 2019), Kodaikanal Solar Observatory (IIA), Kodaikanal (RETCO-V, 2023), and IIT, Indore (RETCO-VI, 2025).",
     "The aim of the conference is to bring together a group of researchers from all over India to discuss theoretical and observational progress towards the understanding of accretion disc and jets around compact objects. In the meeting, participants will discuss the latest results on the theoretical modelling, numerical simulations and observational findings.",
-    "A special session marking 75 years of Bondi flow will be held during the conference.",
+    "A special session marking 75 years of Bondi accretion will be held during the conference.",
   ],
 
   /* ---------- Scientific topics ---------- */
