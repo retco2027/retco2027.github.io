@@ -43,7 +43,7 @@ const CONFIG = {
 
   /* ---------- Important dates ---------- */
   importantDates: [
-    { label: "Abstract submission opens", date: "20/12/2026" },
+    { label: "Abstract submission opens", date: "21/12/2026" },
     { label: "Abstract submission deadline", date: "28/02/2027" },
     { label: "Notification of acceptance",  date: "20/03/2027" },
     { label: "Registration opens", date: "21/03/2027" },
