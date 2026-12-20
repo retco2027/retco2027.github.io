@@ -102,6 +102,7 @@ const CONFIG = {
     { name: "  Abhinav Jamwal"},
     { name: "  Lilavati Tandi"},
     { name: "  Megha Tomer"},
+    { name: "  Kirit Makwana"},
     { name: "  Sameer Choudhary"},
     { name: "  Sanjeev K"},
     { name: "  Shivanshu Pandey"},
