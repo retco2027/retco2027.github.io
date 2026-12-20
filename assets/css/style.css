@@ -132,6 +132,7 @@ h3 { font-size: 1.2rem; margin-top: 1.2em; }
 #committees .two-col { grid-template-columns: 1fr 1fr; }
 #loc { columns: 2; column-gap: 2rem; }
 #loc li { break-inside: avoid; }
+#loc li:first-child { column-span: all; }
 @media (max-width: 600px) { #loc { columns: 1; } }
 
 /* Phones and small screens: stack the committees, one column each */
