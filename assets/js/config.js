@@ -38,7 +38,7 @@ const CONFIG = {
     { title: "X-ray Binaries"},
     { title: "Pulsars & Magnetars" },
     { title: "Cataclysmic Variables" },
-    { title: "Supernova" },
+    { title: "Supernova & GRB" },
   ],
 
   /* ---------- Important dates ---------- */
